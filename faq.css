@@ -1,0 +1,58 @@
+#body{
+    background-color: #272727;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+    /* scrollbar management */
+    overflow-y: scroll;
+    scrollbar-width: none;
+    /* IE and Edge */
+    -ms-overflow-style: none;
+}
+
+/*scrollbar for chrome*/
+#body::-webkit-scrollbar{
+    width: 0.2em;
+    background-color: transparent;
+  }
+
+#body h1{
+    color: white;
+    size: 40px;
+    text-align: center;
+}
+
+#body h2{
+    color: #00d755;
+}
+
+#body h3{
+    border-left: 5px solid #00d755;
+    padding-left: 10px;
+}
+
+#body h3:hover{
+    background-color: #00d755;
+    color: #272727;
+}
+
+#return{
+    position: fixed;
+    text-decoration: none;
+    padding: 10px 10px;
+    border-radius: 20px;
+    background-color: #00d755;
+    color: #fff;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    height: 20px;
+    display: flex; /* use flex layout */
+    align-items: center; /* center the button vertically */
+    justify-content: center; /* center the button horizontally */
+    width: 97vw;
+    position: absolute;
+  }
+
+  #return:hover{
+    opacity: 0.8;
+  }
